@@ -76,3 +76,10 @@ nextBtn.addEventListener("click", () => {
 
 
 loadLevel();
+
+
+// {
+//   seq: [1, 2, 6, 15, 31],
+//   answer: 56,
+//   rule: "Add squares: +1², +2², +3², +4², +5²"
+// }
