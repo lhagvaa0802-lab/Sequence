@@ -16,6 +16,7 @@ const sequences = [
   { seq: [2, 5, 14, 41], answer: 122, rule: "×3 −1" },
   { seq: [3, 5, 7, 11], answer: 13, rule: "Prime numbers" },
   { seq: [1, 4, 9, 16], answer: 25, rule: "Squares" },
+  {seq: [1, 2, 6, 15, 31],answer: 56,rule: "Add squares: +1², +2², +3², +4², +5²"},
 ];
 
 let score = 0;
@@ -78,8 +79,3 @@ nextBtn.addEventListener("click", () => {
 loadLevel();
 
 
-// {
-//   seq: [1, 2, 6, 15, 31],
-//   answer: 56,
-//   rule: "Add squares: +1², +2², +3², +4², +5²"
-// }
